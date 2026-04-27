@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.wrapper{
+    height: 100vh;
+    width: 100vw;
+}
+
+header{
+    margin-top: 47px;
+    margin-left: 42px;
+}
+
+.link-reader{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 28px;
+    letter-spacing: 0.88px;
+    text-align: center;
+    color: Company;
+    margin-right: 32px;
+    cursor: pointer;
+}
+
+.link-reader:hover{
+    opacity: 0.5;
+}
+
+.link-reader:active{
+    opacity: 1.0
+}
+
+.btn-reader{
+    width: 124px;
+    height: 51px;
+    background: #6FBF44;
+    border-radius: 6px;
+    border: 1px solid;
+    border-color: #4CB538;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 32px;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.btn-reader:hover{
+     opacity: 0.5;
+}
+
+.btn-reader:active{
+     opacity: 1.0
+}
+
+.section-left{
+    display: inline-block;
+    margin-top: 175px;
+    margin-left: 121px;
+}
+
+img{
+    width: 595px;
+    height: 500px;
+    position: relative;
+}
+
+h1{
+    width: 582px;
+    height: 164px;
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color: #161A49;
+}
+
+p{
+    width: 493px;
+    height: 99px;
+    font-weight: 400;
+    font-size:18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #4B505A;
+    margin-top: 47px;
+    margin-bottom: 55px;
+}
+
+.link-learnMore{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 36px;
+    letter-spacing: 1px;
+    color: #6FBF44;
+    cursor: pointer;
+}
+
+.link-learnMore:hover{
+    opacity: 0.5;
+}
+
+.link-learnMore:active{
+    opacity: 1.0
+}
+
+.section-right{
+    display: inline-block;
+    margin-left: 85px;
+}
+
+@media screen and (max-width: 800px){
+    .wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .section-right{
+        order: 1;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .section-left{
+        order: 2;
+        margin: 0;
+        padding: 0;
+        width: 100%;    
+        text-align: center;    
+    }
+
+    header{
+        width: auto;
+        position: absolute;
+        right: 0;
+        margin-top: 17px;
+        margin-right: 15px;
+    }
+
+    .link-reader{
+        display: none;
+    }
+
+    .btn-reader{
+        width: 91px;
+        height: 31px;
+        font-size: 12px;
+        line-height: 24px;
+    }
+
+    h1{
+        width: auto;
+        height: auto;
+        font-size: 30px;
+        line-height: 30px;
+        letter-spacing: 0.6px;
+        margin: 83px 55px 0px;
+    }
+
+    p{
+        width: auto;
+        height: auto;
+        margin: 10px 43px 26px;
+    }
+
+    .link-learnMore{
+        margin-top: 26px;
+    }
+
+
+    img{
+        width: 312px;
+        height: 288px;
+        margin: 59px 39px 22px;
+    }
+
+}
